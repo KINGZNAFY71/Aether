@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Digital - Elevate Your Presence</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Inter font and custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#4f46e5', // Indigo-600
+                        'primary-dark': '#3730a3', // Indigo-900
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Apply smooth scrolling for internal links */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white font-sans antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-sm shadow-lg border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight text-primary">Aether Digital</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="text-gray-300 hover:text-white transition duration-200">Features</a>
+                <a href="#services" class="text-gray-300 hover:text-white transition duration-200">Services</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition duration-200">Contact</a>
+            </nav>
+            <a href="login.html" class="hidden md:block bg-primary hover:bg-indigo-700 text-white font-semibold py-2 px-5 rounded-full shadow-md transition duration-300">
+                Get Started
+            </a>
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button class="md:hidden p-2 rounded-lg text-gray-300 hover:text-white hover:bg-gray-800 transition duration-200">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-20 md:py-32 text-center relative overflow-hidden">
+            <!-- Background gradient effect -->
+            <div class="absolute inset-0 opacity-10 bg-gradient-to-br from-indigo-900 to-gray-900"></div>
+
+            <div class="relative max-w-4xl mx-auto px-4">
+                <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold mb-6 leading-tight">
+                    <span class="block">Design The Future,</span>
+                    <span class="block text-primary">Today.</span>
+                </h1>
+                <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">
+                    Aether Digital crafts **high-impact, scalable web experiences** that merge cutting-edge technology with minimalist, intuitive design.
+                </p>
+                <a href="#services" class="inline-flex items-center justify-center bg-primary hover:bg-indigo-700 text-white text-lg font-semibold py-3 px-8 rounded-full shadow-2xl shadow-primary/50 transition duration-300 transform hover:scale-105">
+                    Explore Our Work
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Features/Value Proposition Section -->
+        <section id="features" class="py-16 md:py-24 bg-gray-800 border-t border-b border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-center mb-16">The **Core** of Our Approach</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Feature 1: Simplicity -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-700 shadow-2xl hover:shadow-primary-dark/50 transition duration-300 transform hover:-translate-y-1">
+                        <div class="text-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3.25m-7.25 0h10.5m-3.25 0h-4M15 11V6a3 3 0 00-3-3H9a3 3 0 00-3 3v5"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Minimalist Simplicity</h3>
+                        <p class="text-gray-400">
+                            We believe great design is invisible. We strip away the unnecessary, focusing on core functionality and user flow for effortless engagement.
+                        </p>
+                    </div>
+
+                    <!-- Feature 2: Speed -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-700 shadow-2xl hover:shadow-primary-dark/50 transition duration-300 transform hover:-translate-y-1">
+                        <div class="text-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Blazing Performance</h3>
+                        <p class="text-gray-400">
+                            Performance is paramount. Our optimization strategies ensure your website loads instantly, reducing bounce rates and improving SEO ranking.
+                        </p>
+                    </div>
+
+                    <!-- Feature 3: Scalability -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-700 shadow-2xl hover:shadow-primary-dark/50 transition duration-300 transform hover:-translate-y-1">
+                        <div class="text-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m-4 10v-4"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Future-Proof Architecture</h3>
+                        <p class="text-gray-400">
+                            Built on modern frameworks, your solution is designed to scale with your business, handling growth without compromising stability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <span class="text-primary text-sm font-semibold uppercase tracking-wider">Services</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold mt-2">What We Build</h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    
+                    <!-- Service 1: Custom Web Development -->
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-white">Custom Web & App Development</h3>
+                        <p class="text-gray-400">
+                            From complex e-commerce platforms to bespoke internal tools, we deliver fully customized digital solutions. We handle the entire lifecycle, ensuring seamless integration and deployment. Our focus is on **clean code and maintainable structure**.
+                        </p>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 mr-2 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                React, Angular, and Next.js Frameworks
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 mr-2 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                Microservices Architecture
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 mr-2 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                Database Design (SQL & NoSQL)
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Placeholder Image/Graphic for Service 1 -->
+                    <div class="bg-gray-700 p-8 rounded-xl aspect-video flex items-center justify-center border border-primary-dark">
+                        <p class="text-xl text-primary font-mono">CODE MOCKUP AREA</p>
+                    </div>
+
+                    <!-- Service 2: Design and Branding -->
+                    <!-- This section is reordered for a staggered visual effect on desktop -->
+                    <div class="order-3 lg:order-2 bg-gray-700 p-8 rounded-xl aspect-video flex items-center justify-center border border-primary-dark">
+                        <p class="text-xl text-primary font-mono">UI/UX MOCKUP AREA</p>
+                    </div>
+
+                    <div class="order-2 lg:order-3 space-y-6">
+                        <h3 class="text-2xl font-bold text-white">Intuitive UI/UX Design</h3>
+                        <p class="text-gray-400">
+                            A compelling product starts with exceptional user experience. Our design process is data-driven, creating beautiful interfaces that are optimized for conversion and user retention.
+                        </p>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 mr-2 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                Wireframing & Prototyping
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 mr-2 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                Responsive & Adaptive Design
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 mr-2 text-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                Design System Development
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Contact Form -->
+        <section id="contact" class="py-16 md:py-24 bg-gray-900 border-t border-gray-800">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold mb-4">Ready to Start Your Project?</h2>
+                <p class="text-xl text-gray-400 mb-8">
+                    Let's collaborate to bring your vision to life with precision and style.
+                </p>
+
+                <div class="bg-gray-800 p-8 rounded-xl shadow-2xl border border-gray-700">
+                    <form onsubmit="handleFormSubmission(event)">
+                        <div class="space-y-4 mb-6">
+                            <input type="text" placeholder="Your Name" required class="w-full bg-gray-700 text-white border border-gray-600 focus:ring-primary focus:border-primary rounded-lg px-4 py-3 placeholder-gray-400 transition duration-200">
+                            <input type="email" placeholder="Your Email" required class="w-full bg-gray-700 text-white border border-gray-600 focus:ring-primary focus:border-primary rounded-lg px-4 py-3 placeholder-gray-400 transition duration-200">
+                            <textarea placeholder="Tell us about your project..." rows="4" required class="w-full bg-gray-700 text-white border border-gray-600 focus:ring-primary focus:border-primary rounded-lg px-4 py-3 placeholder-gray-400 transition duration-200"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-indigo-700 text-white text-lg font-bold py-3 rounded-lg shadow-lg shadow-primary/30 transition duration-300 transform hover:scale-[1.01]">
+                            Send Inquiry
+                        </button>
+                    </form>
+                    <p id="message-box" class="mt-4 text-sm text-green-400 hidden"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p>&copy; 2024 Aether Digital. All rights reserved.</p>
+            <div class="mt-2 text-sm space-x-4">
+                <a href="#" class="hover:text-primary transition duration-200">Privacy Policy</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-primary transition duration-200">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function handleFormSubmission(event) {
+            // Prevent the default form submission behavior
+            event.preventDefault();
+
+            const messageBox = document.getElementById('message-box');
+            messageBox.classList.remove('hidden', 'text-red-400');
+            messageBox.classList.add('text-green-400');
+            messageBox.textContent = 'Thank you! Your inquiry has been sent and we will be in touch shortly.';
+            
+            // Clear the form after a successful submission simulation
+            event.target.reset();
+            
+            // Hide the message after a few seconds
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Optional: Simple Mobile Navigation Toggle (not fully implemented due to single-file complexity for modals, but button is styled)
+        // const menuButton = document.querySelector('header button');
+        // menuButton.addEventListener('click', () => {
+        //     // In a real application, this would toggle a mobile menu visibility
+        //     console.log('Mobile menu toggled');
+        // });
+    </script>
+</body>
+</html>

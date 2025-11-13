@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Digital - Sign In</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Inter font and custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#4f46e5', // Indigo-600
+                        'primary-dark': '#3730a3', // Indigo-900
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-900 text-white font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Header & Navigation (Simple version for login page) -->
+    <header class="bg-gray-900/90 backdrop-blur-sm shadow-lg border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <!-- Link back to the main site -->
+            <a href="index.html" class="text-2xl font-bold tracking-tight text-primary">Aether Digital</a>
+            <a href="index.html" class="bg-gray-700 hover:bg-gray-600 text-white font-semibold py-2 px-5 rounded-full shadow-md transition duration-300">
+                Back to Home
+            </a>
+        </div>
+    </header>
+
+    <!-- Login Page Section -->
+    <main class="flex-grow flex justify-center items-center py-16 px-4">
+        <div class="w-full max-w-md">
+            <h2 class="text-4xl font-extrabold text-center mb-6">Sign In</h2>
+            <p class="text-gray-400 text-center mb-8">Access your personalized Aether Digital dashboard.</p>
+            
+            <div class="bg-gray-800 p-8 rounded-xl shadow-2xl border border-gray-700">
+                <form onsubmit="handleLogin(event)">
+                    <div class="space-y-4 mb-6">
+                        <label for="login-email" class="sr-only">Email</label>
+                        <input type="email" id="login-email" placeholder="Email Address" required class="w-full bg-gray-700 text-white border border-gray-600 focus:ring-primary focus:border-primary rounded-lg px-4 py-3 placeholder-gray-400 transition duration-200">
+                        
+                        <label for="login-password" class="sr-only">Password</label>
+                        <input type="password" id="login-password" placeholder="Password" required class="w-full bg-gray-700 text-white border border-gray-600 focus:ring-primary focus:border-primary rounded-lg px-4 py-3 placeholder-gray-400 transition duration-200">
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-primary hover:bg-indigo-700 text-white text-lg font-bold py-3 rounded-lg shadow-lg shadow-primary/30 transition duration-300 transform hover:scale-[1.01]">
+                        Log In Securely
+                    </button>
+                    
+                    <p class="text-center text-sm mt-4 text-gray-500">
+                        Don't have an account? <a href="#" class="text-primary hover:underline">Sign Up</a>
+                    </p>
+                </form>
+                <p id="login-status-box" class="mt-4 text-sm text-green-400 hidden"></p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-4 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <p class="text-sm">&copy; 2024 Aether Digital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Handles the simulated login form submission
+        function handleLogin(event) {
+            event.preventDefault();
+
+            const statusBox = document.getElementById('login-status-box');
+            statusBox.classList.remove('hidden', 'text-red-400');
+            statusBox.classList.add('text-green-400');
+            statusBox.textContent = 'Login successful! Redirecting to home... (Simulated)';
+            
+            // Simulate clearing the form
+            document.getElementById('login-email').value = '';
+            document.getElementById('login-password').value = '';
+            
+            // After 2 seconds, simulate navigation back to the main view
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
